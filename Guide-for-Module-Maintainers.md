@@ -1,22 +1,22 @@
 # Current maintainers
 
-mod-lang-jruby       - Tim
-mod-lang-groovy      - Tim
-mod-lang-jython      - Jordan
-mod-lang-js          - Lance
-mod-lang-rhino       - Lance
-mod-lang-dynjs       - Lance
-mod-lang-scala       - Galder
-mod-lang-clojure     - Toby
-mod-lang-php         - Jordan
-mod-rxvertx          - Peter
-mod-mysql-postgresql - Joern
-mod-auth-mgr         - Tim
-mod-work-queue       - Tim
-mod-web-server       - Tim 
-mod-mailer           - Tim
-mod-mongo-persistor  - Tim
-mod-redis            - Paulo
+* mod-lang-jruby       - Tim
+* mod-lang-groovy      - Tim
+* mod-lang-jython      - Jordan
+* mod-lang-js          - Lance
+* mod-lang-rhino       - Lance
+* mod-lang-dynjs       - Lance
+* mod-lang-scala       - Galder
+* mod-lang-clojure     - Toby
+* mod-lang-php         - Jordan
+* mod-rxvertx          - Peter
+* mod-mysql-postgresql - Joern
+* mod-auth-mgr         - Tim
+* mod-work-queue       - Tim
+* mod-web-server       - Tim 
+* mod-mailer           - Tim
+* mod-mongo-persistor  - Tim
+* mod-redis            - Paulo
 
 # Handle GitHub issues
 
