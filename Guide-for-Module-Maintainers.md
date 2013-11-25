@@ -1,6 +1,4 @@
-# Guide for module maintainers
-
-## Current maintainers
+# Current maintainers
 
 mod-lang-jruby       - Tim
 mod-lang-groovy      - Tim
@@ -20,7 +18,7 @@ mod-mailer           - Tim
 mod-mongo-persistor  - Tim
 mod-redis            - Paulo
 
-## GitHub issues
+# Handle GitHub issues
 
 Triage, and fix (if appropriate) any GitHub issues.
 
@@ -28,13 +26,13 @@ Always assign issues to a milestone.
 
 Maintain a milestone per release.
 
-## Process pull requests
+# Process pull requests
 
 Triage and process pull requests, if appropriate.
 
 *Please make sure all contributors have signed the Eclipse CLA*
 
-## Releases
+# Perform Releases
 
 It's the module maintainer's responsibility to create a push releases.
 
@@ -44,11 +42,11 @@ Please make sure there is a GitHub issues milestone for each release and each re
 
 For each release please make sure all artifacts are pushed to Maven Central.
 
-### API compatibility
+## API compatibility
 
 Please note that the public API can only be broken on major releases. For any minor or point releases any changes to the API must be *API compatible*.
 
-## Cloudbees
+# Manage Cloudbees build
 
 Official modules should have a continuous build in Cloudbees https://vertx.ci.cloudbees.com/
 
